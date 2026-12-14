@@ -1,0 +1,106 @@
+{
+  "businessName": "Samriddhi Vindhyawasini Beauty Parlour",
+  "phone": "8795365352",
+  "whatsapp": "918795365352",
+  "academy": "Beauty & Boutique Academy में courses, training और fees की जानकारी के लिए WhatsApp पर enquiry भेजें।",
+  "offer": "",
+  "services": [
+    {
+      "category": "Makeup",
+      "name": "Bridal Makeup",
+      "price": "Contact for price"
+    },
+    {
+      "category": "Makeup",
+      "name": "Engagement Makeup",
+      "price": "Contact for price"
+    },
+    {
+      "category": "Makeup",
+      "name": "Party Makeup",
+      "price": "Contact for price"
+    },
+    {
+      "category": "Makeup",
+      "name": "Normal Makeup",
+      "price": "Contact for price"
+    },
+    {
+      "category": "Hair",
+      "name": "Hair Cutting",
+      "price": "Contact for price"
+    },
+    {
+      "category": "Hair",
+      "name": "Hair Styling",
+      "price": "Contact for price"
+    },
+    {
+      "category": "Hair",
+      "name": "Hair Straightening",
+      "price": "Contact for price"
+    },
+    {
+      "category": "Hair",
+      "name": "Hair Smoothening",
+      "price": "Contact for price"
+    },
+    {
+      "category": "Hair",
+      "name": "Keratin",
+      "price": "Contact for price"
+    },
+    {
+      "category": "Hair",
+      "name": "Hair Spa",
+      "price": "Contact for price"
+    },
+    {
+      "category": "Hair",
+      "name": "Hair Treatment",
+      "price": "Contact for price"
+    },
+    {
+      "category": "Hair",
+      "name": "Hair Colour",
+      "price": "Contact for price"
+    },
+    {
+      "category": "Skin & Beauty",
+      "name": "Waxing",
+      "price": "Contact for price"
+    },
+    {
+      "category": "Skin & Beauty",
+      "name": "Bleach",
+      "price": "Contact for price"
+    },
+    {
+      "category": "Skin & Beauty",
+      "name": "Polishing",
+      "price": "Contact for price"
+    },
+    {
+      "category": "Skin & Beauty",
+      "name": "Manicure",
+      "price": "Contact for price"
+    },
+    {
+      "category": "Skin & Beauty",
+      "name": "Pedicure",
+      "price": "Contact for price"
+    },
+    {
+      "category": "Nail",
+      "name": "Nail Extension",
+      "price": "Contact for price"
+    },
+    {
+      "category": "Nail",
+      "name": "Nail Art",
+      "price": "Contact for price"
+    }
+  ],
+  "gallery": [],
+  "reviews": []
+}
